@@ -15,7 +15,7 @@ body{font-family:Jost,Arial,sans-serif;font-size:20px;line-height:1.35;color:#00
 img{display:block;max-width:100%;height:auto;border:0}
 a{color:#000}
 ::selection{background:#000;color:#ffcf1a}
-a:focus-visible,input:focus-visible+.knob{outline:4px solid #000;outline-offset:3px}
+a:focus-visible{outline:4px solid #000;outline-offset:3px}
 .in{max-width:1180px;margin:0 auto;padding:0 18px}
 section{padding:34px 0 38px}
 h1{font-size:42px;line-height:1;font-weight:700;letter-spacing:-.025em}
@@ -41,10 +41,8 @@ a.cost{color:#c9220c}
 .bar .call{padding:8px 10px 10px;font-size:18px}
 /* первый экран */
 .hero{padding:22px 0 26px;overflow:hidden}
-.hero p{margin-top:12px;font-size:21px;line-height:1.3}
-.hero .pic{margin:14px -8px 0}.hero .cap{margin:0 8px 6px;font-size:19px}
-.two{display:flex;justify-content:space-between;font-size:19px;font-weight:600;margin-top:6px}
-.two span{width:48%}.two span+span{text-align:right}
+.hero .duo{margin-top:16px}.hero p{margin-top:12px;font-size:21px;line-height:1.3}
+
 .hero .call{display:none}
 /* услуги */
 .list{list-style:none}
@@ -53,14 +51,10 @@ a.cost{color:#c9220c}
 .list img{width:112px;height:112px;border-radius:10px;flex:none;margin-right:16px}
 .list p{font-size:18px;line-height:1.25;margin-top:4px}
 .cost{display:block;font-size:22px;font-weight:600;margin-top:5px;white-space:nowrap}
-/* было и стало */
-.ba{position:relative;border:3px solid #000;border-radius:12px;overflow:hidden;background:#ffcf1a}
-.ba img{width:100%}
-.ba .b{position:absolute;left:0;top:0;-webkit-clip-path:inset(0 0 0 50%);clip-path:inset(0 0 0 50%)}
-.ba input{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
-.knob{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff;pointer-events:none}
-.knob svg{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px}
-.ba+.two{margin-top:10px}.pull{font-size:19px;margin:-12px 0 10px}
+/* до и после */
+.duo{display:flex;justify-content:space-between}.duo figure{position:relative;width:49.2%}.duo img{width:100%;border-radius:10px}
+.duo figcaption{position:absolute;left:0;bottom:0;font-size:18px;line-height:1.1;font-weight:700;padding:7px 11px 8px;border-radius:0 10px 0 10px;min-width:32%;text-align:center}
+.do{background:#fff}.po{background:#000;color:#ffcf1a}.rd{width:100%;border-radius:12px}.cap{font-weight:600;margin-top:8px}
 .why{font-size:23px;line-height:1.3;margin-top:18px;max-width:32em}
 /* цены */
 .sets{list-style:none}
@@ -69,10 +63,8 @@ a.cost{color:#c9220c}
 .sets .cost{font-size:34px;font-weight:700;letter-spacing:-.02em;margin-top:6px}
 .note{font-size:18px}h2.near{margin-bottom:8px}.sub{margin-bottom:18px}
 /* примеры */
-.work{list-style:none}
-.work li{margin-bottom:30px}
-.work img{width:100%;height:210px;object-fit:cover;border-radius:12px;margin-bottom:12px}
-.work p{margin-top:5px}.ph{position:relative;display:block}.ph i{position:absolute;left:0;bottom:12px;background:#fff;font-style:normal;font-size:17px;padding:5px 12px 6px;border-radius:0 8px 0 12px}
+.pairs,.cars{list-style:none}.pairs li{margin-bottom:28px}.pairs h3{margin-top:10px}.pairs p{margin-top:2px}
+.more{margin-top:14px}.cars{display:flex;flex-wrap:wrap;justify-content:space-between}.cars li{width:48.6%;margin-bottom:18px}.cars img{width:100%;border-radius:10px}.cars p{font-size:18px;line-height:1.2;margin-top:6px}
 .big{display:inline-block;border:3px solid #000;border-radius:10px;font-weight:600;font-size:21px;line-height:1.15;text-decoration:none;padding:14px 20px;background:#fff}
 .big:hover{background:#000;color:#fff}
 /* кто мы */
@@ -89,24 +81,24 @@ a.cost{color:#c9220c}
 .where p{margin:12px 0 20px}
 .where .call{margin:0 0 14px}
 .where .big{display:block;text-align:center}
-@media (max-width:350px){.list img,.q{width:84px;height:84px;margin-right:12px}.q{line-height:80px;font-size:62px}h1{font-size:37px}h2{font-size:31px}h3{font-size:22px}.sets .cost{font-size:30px}.adr{font-size:37px}.bar .call b{font-size:30px}}
+@media (max-width:350px){.duo figcaption{font-size:15px;padding:6px 7px 7px}.list img,.q{width:84px;height:84px;margin-right:12px}.q{line-height:80px;font-size:62px}h1{font-size:37px}h2{font-size:31px}h3{font-size:22px}.sets .cost{font-size:30px}.adr{font-size:37px}.bar .call b{font-size:30px}}
 @media (min-width:640px){
  .list{display:flex;flex-wrap:wrap;justify-content:space-between}.list li{width:48.5%}.list li:nth-last-child(2){border-bottom:2px solid #000}
- .sets,.work{display:flex;justify-content:space-between}.sets li,.work li{width:32%;margin-bottom:20px}.sets li{padding-left:12px;padding-right:12px}
+ .sets{display:flex;justify-content:space-between}.sets li{width:32%;margin-bottom:20px}.pairs{display:flex;flex-wrap:wrap;justify-content:space-between}.pairs li{width:48.5%}.cars li{width:23.6%}.sets li{padding-left:12px;padding-right:12px}
 }
 @media (min-width:640px) and (max-width:1023px){.sets .cost{font-size:25px;letter-spacing:-.03em}.sets h3{font-size:22px}}
 @media (min-width:900px){
  body{padding-bottom:0}.bar{display:none}.top{position:-webkit-sticky;position:sticky;top:0;z-index:9;border-bottom:2px solid #000}[id]{scroll-margin-top:70px}
  .q{width:136px;height:136px;line-height:132px;margin-right:22px}.who .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}.who h2{width:100%}.who .txt{width:52%}.who .goal{width:42%;margin-top:0!important}
  .in{padding:0 32px}section{padding:80px 0}
- h1{font-size:74px;font-size:clamp(58px,6vw,82px)}h2{font-size:54px;margin-bottom:32px}h3{font-size:27px}
+ h1{font-size:64px;font-size:clamp(50px,5vw,70px)}h2{font-size:54px;margin-bottom:32px}h3{font-size:27px}
  .name{font-size:32px}.name span{font-size:19px}
  .top .go{font-size:19px}.top .tel{font-size:40px;letter-spacing:-.02em;line-height:1}
- .hero{padding:44px 0 50px}.hero .row{display:flex;align-items:flex-end;justify-content:space-between}.hero h1{width:63%}.hero .txt{width:33%}.hero p{margin:0 0 16px;font-size:22px}
- .hero .call{display:block}.hero .call b{font-size:36px}.hero .pic{margin:30px auto 0;max-width:1000px}.hero .two{max-width:900px;margin-left:auto;margin-right:auto;font-size:22px}
+ .hero{padding:40px 0 48px}.hero .in{display:flex;align-items:center;justify-content:space-between}.hero .txt{width:45%}.hero .duo{width:51%;margin:0}.hero p{margin:18px 0 22px;font-size:24px}
+ .hero .call{display:block;max-width:400px}.hero .call b{font-size:36px}.duo figcaption{font-size:21px}
  .list img{width:136px;height:136px;margin-right:22px}.list p{font-size:20px}.cost{font-size:25px}
  .split{display:flex;justify-content:space-between;align-items:center}.split>div:first-child{width:57%}.split>div:last-child{width:38%}
- .why{font-size:26px;margin-top:0}.work img{height:270px}.who p{font-size:27px}.goal{font-size:50px!important}
+ .why{font-size:26px;margin-top:0}.split>div:first-child{max-width:560px}.pairs li{width:31.6%;margin-bottom:36px}.pairs p,.cars p{font-size:20px}.who p{font-size:27px}.goal{font-size:50px!important}
  .steps{display:flex;justify-content:space-between}.steps li{width:23%;padding:64px 0 0}.steps li:before{top:0}
  .adr{font-size:74px}.where .row{display:flex;justify-content:space-between;align-items:flex-end}.where .btn{width:400px}
 }
@@ -118,29 +110,26 @@ a.cost{color:#c9220c}
 
 <main>
 <section class="hero y"><div class="in">
- <div class="row"><h1>Защитим машину от камней и ржавчины</h1>
- <div class="txt"><p>Ещё чистим салон, моем, полируем, красим и делаем тише в дороге.</p><a class="call" href="tel:+79803504410">Позвонить<b>8 980 350-44-10</b></a></div></div>
- <div class="pic"><p class="cap">Так машина выглядит снизу:</p><img src="files/hero.jpg" width="1500" height="641" alt="Машина, вид снизу. Слева голый металл, справа чёрный защитный слой"></div>
- <div class="two"><span>Без защиты</span><span>С защитой</span></div>
+ <div class="txt"><h1>Защитим машину от камней и ржавчины</h1><p>Ещё чистим салон, моем, полируем, красим и делаем тише в дороге.</p><a class="call" href="tel:+79803504410">Позвонить<b>8 980 350-44-10</b></a></div>
+ <div class="duo"><figure><img src="files/f_dno_do.jpg" width="720" height="960" alt="Дно машины на подъёмнике: до"><figcaption class="do">До защиты</figcaption></figure><figure><img src="files/f_dno_posle.jpg" width="720" height="960" alt="Дно машины на подъёмнике: после"><figcaption class="po">После защиты</figcaption></figure></div>
 </div></section>
 
 <section id="uslugi"><div class="in">
  <h2>Что мы делаем</h2>
  <ul class="list">
-  <li><img loading="lazy" src="files/new.jpg" width="360" height="360" alt="Камни на чёрном защитном слое"><div><h3>Защита от камней</h3><p>Чёрный прочный слой снизу. Это называют антигравий.</p><span class="cost">от 20 000 руб.</span></div></li>
-  <li><img loading="lazy" src="files/rust.jpg" width="360" height="360" alt="Ржавчина на металле"><div><h3>Защита от ржавчины</h3><p>Дно, вокруг колёс и внутри полостей. Антикор.</p><span class="cost">от 3 000 руб.</span></div></li>
-  <li><img loading="lazy" src="files/dent.jpg" width="360" height="360" alt="Вмятина на красном кузове"><div><h3>Вмятины и покраска</h3><p>Кузовной ремонт.</p><span class="cost">цена по телефону</span></div></li>
-  <li><img loading="lazy" src="files/scratch.jpg" width="360" height="360" alt="Слева царапины, справа блеск"><div><h3>Убрать царапины</h3><p>Полировка. Кузов снова блестит.</p><span class="cost">от 10 000 руб.</span></div></li>
-  <li><img loading="lazy" src="files/seat.jpg" width="360" height="360" alt="Сиденье: слева грязное, справа чистое"><div><h3>Чистка салона</h3><p>Пятна, грязь и запах. Химчистка.</p><span class="cost">от 12 000 руб.</span></div></li>
-  <li><img loading="lazy" src="files/noise.jpg" width="360" height="360" alt="Материал для шумоизоляции"><div><h3>Тише в салоне</h3><p>Меньше гула от колёс. Шумоизоляция.</p><span class="cost">от 10 000 руб.</span></div></li>
-  <li><img loading="lazy" src="files/wash.jpg" width="360" height="360" alt="Пена и капли воды на кузове"><div><h3>Мойка</h3><p>Кузов, салон, двигатель и дно.</p><span class="cost">от 1 200 руб.</span></div></li>
+  <li><img loading="lazy" src="files/u_kamni.jpg" width="360" height="360" alt="Чёрный защитный слой в арке колеса"><div><h3>Защита от камней</h3><p>Чёрный прочный слой снизу. Это называют антигравий.</p><span class="cost">от 20 000 руб.</span></div></li>
+  <li><img loading="lazy" src="files/u_rzha.jpg" width="360" height="360" alt="Дно машины под чёрной защитой"><div><h3>Защита от ржавчины</h3><p>Дно, вокруг колёс и внутри полостей. Антикор.</p><span class="cost">от 3 000 руб.</span></div></li>
+  <li><img loading="lazy" src="files/u_kraska.jpg" width="360" height="360" alt="Мастер красит кузов в красный цвет"><div><h3>Вмятины и покраска</h3><p>Кузовной ремонт.</p><span class="cost">цена по телефону</span></div></li>
+  <li><img loading="lazy" src="files/u_polirovka.jpg" width="360" height="360" alt="Проверка блеска крышки багажника лампой"><div><h3>Убрать царапины</h3><p>Полировка. Кузов снова блестит.</p><span class="cost">от 10 000 руб.</span></div></li>
+  <li><img loading="lazy" src="files/u_salon.jpg" width="360" height="360" alt="Пол в салоне: слева грязный, справа чистый"><div><h3>Чистка салона</h3><p>Пятна, грязь и запах. Химчистка.</p><span class="cost">от 12 000 руб.</span></div></li>
+  <li><img loading="lazy" src="files/u_tishe.jpg" width="360" height="360" alt="Дверь машины с шумоизоляцией"><div><h3>Тише в салоне</h3><p>Меньше гула от колёс. Шумоизоляция.</p><span class="cost">от 10 000 руб.</span></div></li>
+  <li><img loading="lazy" src="files/u_moyka.jpg" width="360" height="360" alt="Белый пикап в пене"><div><h3>Мойка</h3><p>Кузов, салон, двигатель и дно.</p><span class="cost">от 1 200 руб.</span></div></li>
   <li><span class="q" aria-hidden="true">?</span><div><h3>Не знаете, что нужно?</h3><p>Позвоните и расскажите, что с машиной.</p><a class="cost" href="tel:+79803504410">8 980 350-44-10</a></div></li>
  </ul>
 </div></section>
 
 <section class="y"><div class="in"><h2>Зачем закрывать низ</h2><div class="split">
- <div><p class="pull">Потяните белый кружок</p><div class="ba" id="ba"><img loading="lazy" src="files/do.jpg" width="1000" height="788" alt="Низ машины без защиты"><img loading="lazy" class="b" src="files/posle.jpg" width="1000" height="788" alt="Низ машины с чёрной защитой"><input type="range" min="0" max="100" value="50" aria-label="Сравнить: без защиты и с защитой"><i class="knob"><svg viewBox="0 0 58 58" aria-hidden="true"><circle cx="29" cy="29" r="27" fill="#fff" stroke="#000" stroke-width="3"/><path d="M23 19 13 29l10 10M35 19l10 10-10 10" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></div>
- <div class="two"><span>Без защиты</span><span>С защитой</span></div></div>
+ <div><img loading="lazy" class="rd" src="files/r_dno.jpg" width="900" height="900" alt="Дно машины под чёрным защитным слоем"><p class="cap">Дно под нашей защитой</p></div>
  <div><p class="why">На дороге камни летят в дно машины и сбивают краску. Голый металл ржавеет.</p><p class="why" style="margin-top:16px"><b>Мы наносим снизу прочный чёрный слой. Камни бьют в него, а не в металл.</b></p></div>
 </div></div></section>
 
@@ -153,19 +142,33 @@ a.cost{color:#c9220c}
  <p class="note">Точную цену назовём, когда посмотрим машину.</p>
 </div></section>
 
-<section class="y" id="raboty"><div class="in"><h2>Примеры наших работ</h2>
- <ul class="work">
-  <li><span class="ph"><img loading="lazy" src="files/posle.jpg" width="1000" height="788" alt="Рисунок: дно под чёрной защитой"><i>Рисунок. Здесь будет фото</i></span><h3>Старый Ниссан Примера</h3><p>Работали 7 дней. Клиент написал: «Спасли автомобиль».</p></li>
-  <li><span class="ph"><img loading="lazy" src="files/noise.jpg" width="360" height="360" alt="Рисунок: шумоизоляция"><i>Рисунок. Здесь будет фото</i></span><h3>Тишина и защита сразу</h3><p>Сделали шумоизоляцию и закрыли дно. На трассе стало заметно тише.</p></li>
-  <li><span class="ph"><img loading="lazy" src="files/wash.jpg" width="360" height="360" alt="Рисунок: мойка"><i>Рисунок. Здесь будет фото</i></span><h3>Мойка</h3><p>Клиент написал, что машина стала как новая.</p></li>
+<section class="y" id="raboty"><div class="in"><h2 class="near">Наши работы: до и после</h2><p class="sub">Настоящие фото, без рисунков.</p>
+ <ul class="pairs">
+  <li><div class="duo"><figure><img loading="lazy" src="files/f_arka_do.jpg" width="560" height="560" alt="Арка колеса: до"><figcaption class="do">До</figcaption></figure><figure><img loading="lazy" src="files/f_arka_posle.jpg" width="560" height="560" alt="Арка колеса: после"><figcaption class="po">После</figcaption></figure></div><h3>Арка колеса</h3><p>Закрыли металл чёрным слоем.</p></li>
+  <li><div class="duo"><figure><img loading="lazy" src="files/f_salon_do.jpg" width="560" height="560" alt="Чистка салона: до"><figcaption class="do">До</figcaption></figure><figure><img loading="lazy" src="files/f_salon_posle.jpg" width="560" height="560" alt="Чистка салона: после"><figcaption class="po">После</figcaption></figure></div><h3>Чистка салона</h3><p>Хендай. Отмыли пол и сиденье.</p></li>
+  <li><div class="duo"><figure><img loading="lazy" src="files/f_moyka_do.jpg" width="560" height="560" alt="Мойка дна: до"><figcaption class="do">До</figcaption></figure><figure><img loading="lazy" src="files/f_moyka_posle.jpg" width="560" height="560" alt="Мойка дна: после"><figcaption class="po">После</figcaption></figure></div><h3>Мойка дна</h3><p>Смыли грязь до металла.</p></li>
+  <li><div class="duo"><figure><img loading="lazy" src="files/f_koleso_do.jpg" width="560" height="560" alt="Чистка колёс: до"><figcaption class="do">До</figcaption></figure><figure><img loading="lazy" src="files/f_koleso_posle.jpg" width="560" height="560" alt="Чистка колёс: после"><figcaption class="po">После</figcaption></figure></div><h3>Чистка колёс</h3><p>Диск и шина снова как новые.</p></li>
+  <li><div class="duo"><figure><img loading="lazy" src="files/f_rul_do.jpg" width="560" height="560" alt="Чистка салона: до"><figcaption class="do">До</figcaption></figure><figure><img loading="lazy" src="files/f_rul_posle.jpg" width="560" height="560" alt="Чистка салона: после"><figcaption class="po">После</figcaption></figure></div><h3>Чистка салона</h3><p>Фольксваген. Чистый пол и педали.</p></li>
+  <li><div class="duo"><figure><img loading="lazy" src="files/f_kuzov_do.jpg" width="560" height="560" alt="Уход за кузовом: до"><figcaption class="do">До</figcaption></figure><figure><img loading="lazy" src="files/f_kuzov_posle.jpg" width="560" height="560" alt="Уход за кузовом: после"><figcaption class="po">После</figcaption></figure></div><h3>Уход за кузовом</h3><p>Чёрная машина снова чёрная.</p></li>
  </ul>
- <a class="big" href="https://2gis.ru/lipetsk/gallery/firm/70000001118471925">Посмотреть фото наших работ</a>
+ <h2 class="more">Ещё машины у нас в работе</h2>
+ <ul class="cars">
+  <li><img loading="lazy" src="files/r_podyom.jpg" width="600" height="800" alt="Внедорожник на подъёмнике"><p>Внедорожник на подъёмнике</p></li>
+  <li><img loading="lazy" src="files/r_dver.jpg" width="600" height="800" alt="Шумоизоляция двери"><p>Шумоизоляция двери</p></li>
+  <li><img loading="lazy" src="files/r_l200.jpg" width="600" height="800" alt="Мицубиси в пене"><p>Мицубиси в пене</p></li>
+  <li><img loading="lazy" src="files/r_lexus.jpg" width="600" height="800" alt="Лексус"><p>Лексус</p></li>
+  <li><img loading="lazy" src="files/r_infiniti.jpg" width="600" height="800" alt="Инфинити, салон разобран"><p>Инфинити, салон разобран</p></li>
+  <li><img loading="lazy" src="files/r_dver2.jpg" width="600" height="800" alt="Дверь изнутри, тоже тишина"><p>Дверь изнутри, тоже тишина</p></li>
+  <li><img loading="lazy" src="files/r_prado.jpg" width="600" height="800" alt="Тойота, чистый салон"><p>Тойота, чистый салон</p></li>
+  <li><img loading="lazy" src="files/r_kreta.jpg" width="600" height="800" alt="Хендай Крета"><p>Хендай Крета</p></li>
+ </ul>
+ <a class="big" href="https://2gis.ru/lipetsk/gallery/firm/70000001118471925">Посмотреть все фото</a>
 </div></section>
 
 <section class="who" id="kto"><div class="in"><h2>Кто мы</h2>
  <div class="txt"><p>АВТОРЕАЛ48 это автосервис в Липецке, на Рабочей, 22В. Главное наше дело: защита машин от камней и ржавчины.</p>
  <p>Машину поднимаем на подъёмник, показываем, что с ней, и объясняем каждый шаг.</p>
- <p>В 2ГИС у нас оценка 5 из 5.</p></div>
+ <p>В 2ГИС у нас оценка 5 из 5. Клиент со старым Ниссаном написал: «Спасли автомобиль».</p></div>
  <p class="goal">Наша цель: чтобы ваша машина не гнила и служила дольше.</p>
 </div></section>
 
@@ -178,11 +181,5 @@ a.cost{color:#c9220c}
  <div class="btn"><a class="call" href="tel:+79803504410">Позвонить<b>8 980 350-44-10</b></a><a class="big" href="https://2gis.ru/lipetsk/firm/70000001118471925">Как проехать</a></div>
 </div></div></section>
 </main>
-
-
-<script>
-(function(){var b=document.getElementById('ba');if(!b)return;var r=b.getElementsByTagName('input')[0],i=b.getElementsByClassName('b')[0],k=b.getElementsByClassName('knob')[0];
-function f(){var v=+r.value,c='inset(0 0 0 '+v+'%)';i.style.webkitClipPath=c;i.style.clipPath=c;k.style.left=v+'%'}r.oninput=f;r.onchange=f;f()})();
-</script>
 </body>
 </html>
